@@ -1,0 +1,6 @@
+{
+  "name": "Alaina's Mart",
+  "description": "Comprehensive multi-branch retail ERP and sales management application for Alaina's Mart",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
